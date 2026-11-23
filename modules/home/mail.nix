@@ -18,18 +18,9 @@
             realName = "max";
             userName = "max@macks.cloud";
             address = "max@macks.cloud";
+            flavor = "migadu.com";
             maildir.path = "max";
             passwordCommand = "pass mail/macks.cloud/max@macks.cloud";
-            smtp = {
-              host = "smtp.migadu.com";
-              port = 465;
-              tls.enable = true;
-            };
-            imap = {
-              host = "imap.migadu.com";
-              port = 993;
-              tls.enable = true;
-            };
             aerc.enable = true;
             msmtp.enable = true;
             folders.inbox = "Inbox";
