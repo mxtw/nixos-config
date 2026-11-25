@@ -41,6 +41,7 @@
           browsers
           dev
           foot
+          emacs
           home
           mail
           calendar
