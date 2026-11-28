@@ -40,7 +40,7 @@
       programs.mbsync.enable = true;
       services.mbsync.enable = true;
       services.imapnotify.enable = true;
-      services.imapnotify.path = [ pkgs.coreutils-full ]; # needed in passwordCmd
+      services.imapnotify.path = [ pkgs.coreutils-full pkgs.pass ]; # needed in passwordCmd
       programs.msmtp.enable = true;
 
       xdg.configFile."aerc/stylesets/gruvbox-dark".source = "${gruvbox-aerc}/gruvbox-dark";
