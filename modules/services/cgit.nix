@@ -14,6 +14,7 @@
           about-filter = "${pkgs.cgit}/lib/cgit/filters/about-formatting.sh";
           source-filter = "${pkgs.cgit}/lib/cgit/filters/syntax-highlighting.py";
           enable-git-config = true;
+          enable-index-owner = false;
         };
       };
     };
