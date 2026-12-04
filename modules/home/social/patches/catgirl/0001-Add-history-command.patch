@@ -1,0 +1,38 @@
+From 19c26716656c586df1d12144607dd944a44e2e90 Mon Sep 17 00:00:00 2001
+From: max <max@macks.cloud>
+Date: Fri, 4 Dec 2026 17:11:26 +0100
+Subject: [PATCH] Add /history command
+
+---
+ command.c | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+diff --git a/command.c b/command.c
+index 35e1d63..f80dd21 100644
+--- a/command.c
++++ b/command.c
+@@ -509,6 +509,13 @@ static void commandUnfilter(enum Heat heat, uint id, char *params) {
+ static void commandHighlight(uint id, char *params) {
+ 	commandFilter(Hot, id, params);
+ }
++
++// this is a hack
++static void commandHistory(uint id, char *params) {
++    char *count = "50";
++    if (params) count = params;
++    ircFormat("CHATHISTORY LATEST %s * %s\r\n", idNames[id], count);
++}
+ static void commandIgnore(uint id, char *params) {
+ 	commandFilter(Ice, id, params);
+ }
+@@ -587,6 +594,7 @@ static const struct Handler {
+ 	{ "/exec", commandExec, Multiline | Restrict, 0 },
+ 	{ "/help", commandHelp, 0, 0 }, // Restrict special case.
+ 	{ "/highlight", commandHighlight, 0, 0 },
++    { "/history", commandHistory, 0, 0 },
+ 	{ "/ignore", commandIgnore, 0, 0 },
+ 	{ "/invex", commandInvex, 0, 0 },
+ 	{ "/invite", commandInvite, 0, 0 },
+-- 
+2.56.1
+
