@@ -4,9 +4,9 @@
     programs.senpai = {
       enable = true;
       config = {
-        nickname = "mxtw";
+        nickname = "mxtw@senpai";
         password-cmd = [ "cat" config.sops.secrets.soju-password.path ];
-        address = "ircs://irc.macks.cloud:6697";
+        address = "ircs://bouncer.macks.cloud:6698";
         typings = false;
         colors.nicks = "base";
         colors.unread = "#fabd2f";
