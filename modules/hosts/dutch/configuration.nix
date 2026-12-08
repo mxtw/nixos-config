@@ -13,6 +13,7 @@
       miniflux
       soju
       ergo
+      gamja
       linkding
       nginx
       ntfy

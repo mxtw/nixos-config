@@ -19,8 +19,9 @@
       services.ergochat = {
         enable = true;
         settings = {
-          network.name = "irc.macks.cloud";
+          network.name = "macks.cloud";
           server = {
+            enforce-utf8 = true;
             name = "irc.macks.cloud";
             motd = pkgs.writeText "ergo.motd" ''
               welcome to irc.macks.cloud!
