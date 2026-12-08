@@ -11,7 +11,8 @@
       cgit
       git-mirror
       miniflux
-      irc
+      soju
+      ergo
       linkding
       nginx
       ntfy
